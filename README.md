@@ -31,6 +31,7 @@ Caso «Cooperativa de Ahorros» de [Clases Personales](https://clasespersonales.
 | `Grupo6_Proyecto_Final.ipynb` | Notebook final: carga, tipos y escalas, muestreo, integración, limpieza con registro de decisiones, análisis exploratorio, reporte de calidad ISO/IEC 25012 y conclusiones |
 | `Grupo6_Avance1.ipynb` | Avance 1 (plantilla espejo de las sesiones 1 a 3), tal como se entregó |
 | `Grupo6_Presentacion.pptx` | Presentación para la exposición (9 diapositivas) |
+| `Grupo6_Reporte_Calidad_Datos.pdf` | Reporte de calidad de los datos según ISO/IEC 25012, con el registro de decisiones de limpieza |
 | `figuras/` | Gráficos generados por el notebook |
 
 ## Cómo ejecutarlo
